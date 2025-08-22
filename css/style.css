@@ -1,0 +1,28 @@
+.hijo-1 {
+  background-color: red;
+  width: 300px; 
+  height: 300px; 
+  border: 2px solid;
+  border-radius: 50%; 
+}
+
+.hijo-2 {
+  background-color: yellow;
+  width: 200px; 
+  height: 200px;
+  margin: 50px;
+  border-radius: 50%;
+}
+
+.hijo-3 {
+  background-color: green;
+  width: 100px; 
+  height: 100px; 
+  margin: 50px; 
+  text-align: center;
+  border-radius: 50%; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+}
+
